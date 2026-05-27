@@ -1,0 +1,12 @@
+# Eclipse workspace
+backend/.metadata/
+
+# Spring Boot
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# Ignore Git folders inside projects
+frontend/.git/
+backend/Backend/.git/
